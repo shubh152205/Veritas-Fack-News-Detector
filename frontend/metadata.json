@@ -1,0 +1,5 @@
+{
+  "name": "Copy of  AI Fact Checker",
+  "description": "An advanced fake news detector powered by Gemini AI with real-time Google Search grounding to verify claims, articles, and rumors.",
+  "requestFramePermissions": []
+}
